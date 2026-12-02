@@ -1,6 +1,5 @@
 /**
  * In-memory sequential invoice number generator in INV-YYYY-NNNN format.
- * Note: Not safe across multiple processes or persistent restarts.
  */
 export class InvoiceNumberGenerator {
   private readonly counters = new Map<number, number>();
